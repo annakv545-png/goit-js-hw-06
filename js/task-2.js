@@ -1,9 +1,9 @@
 class Storage{
     #items;
-    constructor(item){
+    constructor(items){
         this.#items = items;
     }
-    getItems(items){
+    getItems(){
         return this.#items;
     }
     addItem(newItem){
